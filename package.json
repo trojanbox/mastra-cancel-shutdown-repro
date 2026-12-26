@@ -1,0 +1,13 @@
+{
+  "name": "mastra-cancel-shutdown-repro",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "@mastra/pg": "1.41.1",
+    "@mastra/redis": "1.5.0",
+    "@mastra/redis-streams": "0.11.1",
+    "@mastra/memory": "1.45.0",
+    "ioredis": "6.1.1"
+  }
+}
